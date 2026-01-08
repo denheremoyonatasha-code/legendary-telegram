@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Elite Touch Services</title>
+<style>
+  /* Reset & basics */
+  body {
+    margin: 0; padding: 0;
+    font-family: 'Raleway', sans-serif;
+    background-color: #001f4d; /* Navy blue */
+    color: #f5f0e6; /* Off-white */
+  }
+  a {
+    color: #d4af37; /* Gold */
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  header {
+    background-color: #002966;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header img {
+    height: 60px;
+  }
+  nav a {
+    margin-left: 25px;
+    font-weight: 600;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  h1, h2 {
+    color: #d4af37;
+  }
+  h1 {
+    font-size: 2.8rem;
+  }
+  h2 {
+    font-size: 2rem;
+    margin-top: 40px;
+    margin-bottom: 15px;
+  }
+  p {
+    line-height: 1.6;
+    color: #f5f0e6;
+  }
+  button {
+    background-color: #d4af37;
+    border: none;
+    padding: 12px 28px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #001f4d;
+    font-size: 1.1rem;
+    margin-top: 20px;
+  }
+  button:hover {
+    background-color: #b28f25;
+  }
+  footer {
+    background-color: #002044;
+    color: #a39d8e;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+  }
+  form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+  }
+  form textarea {
+    resize: vertical;
+    height: 120px;
+  }
+  form label {
+    font-weight: 600;
+    color: #d4af37;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Elite Touch Services Logo" />
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="container">
+  <h1>Elite Touch Services</h1>
+  <p>Your trusted partner for premium cleaning and facility solutions.</p>
+  <p><em>A Touch Above the Rest.</em></p>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
+</section>
+
+<section id="about" class="container">
+  <h2>About Us</h2>
+  <p>Elite Touch Services is proudly co-founded by a dynamic mother and daughter team, combining experience, passion, and dedication to excellence.</p>
+  <p>The mother brings her rich background as a professional Early Childhood Development (ECD) teacher, emphasizing care, patience, and nurturing—values that inspire the company’s attention to detail and personalized service.</p>
+  <p>Together, they lead a passionate team committed to delivering exceptional cleaning and facility management solutions, ensuring every space shines with professionalism and care.</p>
+</section>
+
+<section id="services" class="container">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Residential & Commercial Cleaning</li>
+    <li>Office & Facility Maintenance</li>
+    <li>Hygiene & Sanitation Solutions</li>
+    <li>Specialised Deep Cleaning</li>
+    <li>Event Clean-Up Services</li>
+  </ul>
+</section>
+
+<section id="contact" class="container">
+  <h2>Contact Us</h2>
+  <form action="mailto:info@elitetouchservices.com" method="post" enctype="text/plain">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required placeholder="Your full name" />
+    
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required placeholder="you@example.com" />
+    
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Elite Touch Services. All rights reserved.</p>
+  <p>
+    <a href="https://www.facebook.com/EliteTouchServices" target="_blank">Facebook</a> | 
+    <a href="https://www.linkedin.com/company/elitetouchservices" target="_blank">LinkedIn</a>
+  </p>
+</footer>
+
+</body>
+</html>
